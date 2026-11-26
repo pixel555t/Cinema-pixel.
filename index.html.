@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cinema Pixel</title>
+
+<style>
+• {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #09090f;
+color: white;
+text-align: center;
+}
+
+header {
+padding: 25px;
+border-bottom: 1px solid #302044;
+color: #a855f7;
+font-size: 25px;
+font-weight: bold;
+}
+
+.hero {
+padding: 80px 20px;
+background: radial-gradient(
+ellipse at top, #35105c, #09090f 70%
+);
+}
+
+.ghost {
+font-size: 100px;
+filter: drop-shadow(0 0 25px #a855f7);
+animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+0%, 100% { transform: translateY(0); }
+50% { transform: translateY(-12px); }
+}
+
+h1 {
+font-size: clamp(40px, 8vw, 65px);
+margin: 20px 0;
+color: #a855f7;
+text-shadow: 0 0 30px #7c3aed;
+}
+
+p {
+color: #c4c4d0;
+line-height: 1.7;
+}
+
+.status {
+display: inline-block;
+padding: 15px 30px;
+margin-top: 20px;
+border-radius: 30px;
+background: #7c3aed;
+font-weight: bold;
+box-shadow: 0 0 25px #7c3aed66;
+}
+
+.features {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+padding: 40px 20px;
+}
+
+.card {
+background: #161020;
+border: 1px solid #49236b;
+border-radius: 20px;
+padding: 30px;
+width: 260px;
+}
+
+.card h2 {
+color: #a855f7;
+}
+
+footer {
+padding: 30px;
+color: #888;
+border-top: 1px solid #302044;
+}
+
+@media (prefers-reduced-motion: reduce) {
+.ghost { animation: none; }
+}
+</style>
+</head>
+
+<body>
+
+<header>👻 CINEMA PIXEL</header>
+
+<section class="hero">
+
+<div class="ghost">👻</div>
+
+<h1>CINEMA PIXEL</h1>
+
+<h2>O cinema é de todos.</h2>
+
+<p>
+Uma nova experiência de cinema.<br>
+Um aplicativo Android gratuito,
+criado para os amantes de filmes e séries.
+</p>
+
+<div class="status">
+Em desenvolvimento
+</div>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+<h2>🎬 Catálogo</h2>
+<p>Descubra filmes e séries em uma
+interface moderna e intuitiva.</p>
+</div>
+
+<div class="card">
+<h2>💜 Comunidade</h2>
+<p>Uma plataforma colaborativa para
+compartilhar conteúdos autorizados.</p>
+</div>
+
+<div class="card">
+<h2>📱 Android</h2>
+<p>Projetado para celulares e tablets,
+com visual cinematográfico.</p>
+</div>
+
+</section>
+
+<footer>
+Cinema Pixel © 2026<br>
+Projeto independente em desenvolvimento.
+</footer>
+
+</body>
+</html>
